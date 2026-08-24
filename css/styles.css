@@ -1,0 +1,176 @@
+/* BharatRetail Edge AI - Custom Styles & Theme
+   Enterprise Indian Retail Aesthetic: Warm Sand Background, Deep Royal Slate Headers, Warm Saffron Accents, Crisp Data Density.
+*/
+
+:root {
+  --bg-sand: #FDFBF7;
+  --bg-surface: #FFFFFF;
+  --bg-slate-header: #0F172A;
+  --text-main: #1E293B;
+  --text-muted: #64748B;
+  --saffron-primary: #D97706;
+  --saffron-dark: #B45309;
+  --saffron-light: #FEF3C7;
+  --crimson-alert: #991B1B;
+  --crimson-light: #FEE2E2;
+  --emerald-good: #166534;
+  --emerald-light: #DCFCE7;
+  --amber-warn: #B45309;
+  --amber-light: #FEF3C7;
+  --border-slate: #E2E8F0;
+  --border-subtle: #F1F5F9;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background-color: var(--bg-sand);
+  color: var(--text-main);
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbar for Enterprise Tables */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* Badge Styles */
+.badge-crimson {
+  background-color: #FEE2E2;
+  color: #991B1B;
+  border: 1px solid #FECACA;
+}
+
+.badge-emerald {
+  background-color: #DCFCE7;
+  color: #166534;
+  border: 1px solid #BBF7D0;
+}
+
+.badge-amber {
+  background-color: #FEF3C7;
+  color: #B45309;
+  border: 1px solid #FDE68A;
+}
+
+.badge-slate {
+  background-color: #F1F5F9;
+  color: #475569;
+  border: 1px solid #E2E8F0;
+}
+
+/* Pulse Animations */
+@keyframes alertPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.85; transform: scale(1.002); }
+}
+
+.animate-alert-pulse {
+  animation: alertPulse 2s infinite ease-in-out;
+}
+
+/* Camera Stream Frame styling */
+.camera-feed-box {
+  position: relative;
+  background: #090D16;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: inset 0 0 20px rgba(0,0,0,0.8);
+}
+
+.camera-feed-box canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Interactive Card Hover effects */
+.retail-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px 0 rgba(0, 0, 0, 0.03);
+  transition: all 0.2s ease-in-out;
+}
+
+.retail-card:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -1px rgba(0, 0, 0, 0.04);
+  border-color: #CBD5E1;
+}
+
+/* Tab Active Styles */
+.nav-tab-btn.active {
+  background-color: #D97706;
+  color: #FFFFFF;
+  font-weight: 600;
+  border-color: #B45309;
+}
+
+.nav-tab-btn {
+  color: #94A3B8;
+  transition: all 0.15s ease-in-out;
+}
+
+.nav-tab-btn:hover:not(.active) {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #F8FAFC;
+}
+
+/* Table styling for High Density Indian Enterprise UI */
+.enterprise-table th {
+  background-color: #F8FAFC;
+  color: #475569;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.75rem 1rem;
+  border-bottom: 2px solid #E2E8F0;
+}
+
+.enterprise-table td {
+  padding: 0.875rem 1rem;
+  font-size: 0.875rem;
+  border-bottom: 1px solid #F1F5F9;
+  vertical-align: middle;
+}
+
+.enterprise-table tr:hover td {
+  background-color: #FFFDF9;
+}
+
+/* Progress bar fill colors */
+.bg-fill-good {
+  background: linear-gradient(90deg, #10B981 0%, #059669 100%);
+}
+
+.bg-fill-warn {
+  background: linear-gradient(90deg, #F59E0B 0%, #D97706 100%);
+}
+
+.bg-fill-danger {
+  background: linear-gradient(90deg, #EF4444 0%, #DC2626 100%);
+}
+
+/* Audio chime waves animation */
+@keyframes soundwave {
+  0% { height: 4px; }
+  50% { height: 16px; }
+  100% { height: 4px; }
+}
+
+.bar-1 { animation: soundwave 1s infinite ease-in-out 0.1s; }
+.bar-2 { animation: soundwave 1s infinite ease-in-out 0.3s; }
+.bar-3 { animation: soundwave 1s infinite ease-in-out 0.5s; }
